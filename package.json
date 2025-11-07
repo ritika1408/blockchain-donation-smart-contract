@@ -1,0 +1,34 @@
+{
+  "name": "donation-smart-contract",
+  "version": "1.0.0",
+  "description": "A decentralized donation smart contract with comprehensive testing and deployment capabilities",
+  "main": "index.js",
+  "scripts": {
+    "compile": "npx hardhat compile",
+    "test": "npx hardhat test",
+    "test:coverage": "npx hardhat coverage",
+    "test:gas": "REPORT_GAS=true npx hardhat test",
+    "deploy": "npx hardhat run scripts/deploy.js",
+    "deploy:sepolia": "npx hardhat run scripts/deploy.js --network sepolia",
+    "node": "npx hardhat node",
+    "console": "npx hardhat console"
+  },
+  "keywords": [
+    "blockchain",
+    "solidity",
+    "smart-contract",
+    "donation",
+    "ethereum",
+    "hardhat"
+  ],
+  "author": "Student Project",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "hardhat": "^2.19.0"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.0",
+    "dotenv": "^16.6.1"
+  }
+}
